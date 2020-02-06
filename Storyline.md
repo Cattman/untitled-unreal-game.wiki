@@ -16,7 +16,7 @@ Story of 2 characters that may or may not both be cats.
 
 Linear story or string of pearls?
 
-
+![Types of Stories](https://github.com/Cattman/untitled-unreal-game/blob/character-model-design/WikiAssets/Images/TypesOfStories.png)
 
 ## Introduction
 
