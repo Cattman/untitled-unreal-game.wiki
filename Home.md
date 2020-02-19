@@ -1,4 +1,4 @@
-# New Name Test
+# Name Test
 
 [Character List](https://github.com/Cattman/untitled-unreal-game/wiki/Character-List)
 
