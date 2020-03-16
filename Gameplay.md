@@ -4,9 +4,12 @@ All animations should be force based (like Rocket League) meaning any of them ca
 
 # Move Set
 
-
+![PS4 Controller](https://github.com/Cattman/untitled-unreal-game/blob/character-model-design/WikiAssets/Images/ps4-control.jpg)
 
 * Jump (X)
 * Double Jump (X)
-* Jab Attack
+* Dash Attack (■) forces you forward
+* Blast (RT) projectile with recoil effect? 
+
+
 
