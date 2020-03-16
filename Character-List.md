@@ -1,3 +1,3 @@
 # Characters
 
-* Cat
+* Rocket the Cat
