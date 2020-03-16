@@ -7,3 +7,5 @@
 [Mission List](https://github.com/Cattman/untitled-unreal-game/wiki/Mission-List)
 
 [Item List](https://github.com/Cattman/untitled-unreal-game/wiki/Item-List)
+
+[Gameplay Ideas](https://github.com/Cattman/untitled-unreal-game/wiki/Gameplay)
