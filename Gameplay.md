@@ -9,7 +9,8 @@ All animations should be force based (like Rocket League) meaning any of them ca
 * Jump (X)
 * Double Jump (X)
 * Dash Attack (■) forces you forward
-* Blast (RT) projectile with recoil effect? 
+* Blast (RB) projectile with recoil effect? Rocket Jump?
+* Sprint (RT)
 
 
 
