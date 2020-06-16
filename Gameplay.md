@@ -16,5 +16,10 @@ All animations should be force based (like Rocket League) meaning any of them ca
 * Arrow Buttons select different items
 * Grapple (RB)
 
+# Gameplay-Loop
 
-
+What is it that will keep people coming back?
+_This can be improved on_
+1. Kill baddies to get _____
+2. Use _____ to upgrade character
+3. Use upgrade to unlock new area 
